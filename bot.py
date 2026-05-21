@@ -5,9 +5,9 @@ from db_handler import init_db, add_user, save_daily_log, get_stats_week, clear_
 from analyzer import generate_insights, plot_mood_trend
 import datetime
 
-API_TOKEN = "8827226020:AAG5Wq5SKrEj6SVGiOkOmBktqR_vbfdqhbM"
+API_TOKEN = "мой токен"
 
-bot = telebot.TeleBot("8827226020:AAG5Wq5SKrEj6SVGiOkOmBktqR_vbfdqhbM")
+bot = telebot.TeleBot("мой токен")
 
 
 init_db()
